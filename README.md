@@ -9,6 +9,8 @@
 
 **Github:** https://github.com/Fulla1996/UTN-TUPaD-P4-TPIntegrador
 
+**Link del video:** https://youtu.be/AJHXh2ivUk0
+
 Aplicación web para la gestión y comercialización de productos de un local gastronómico. El proyecto fue desarrollado para **Programación IV** y está dividido en una API REST y una aplicación frontend.
 
 ## Contenido
